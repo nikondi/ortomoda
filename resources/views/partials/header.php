@@ -13,14 +13,14 @@
             </nav>
             <div class="top-header-info">
                 <?php include __DIR__ . "/header-phone.php"; ?>
-                <div class="header-socials">
-                    <a href="#" class="header-social">
+                <div class="socials">
+                    <a href="#" class="social-link">
                         <img src="/assets/img/icons/telegram.svg" alt="" style="transform: translateX(-1px)"/>
                     </a>
-                    <a href="#" class="header-social">
+                    <a href="#" class="social-link">
                         <img src="/assets/img/icons/vk.svg" alt=""/>
                     </a>
-                    <a href="#" class="header-social">
+                    <a href="#" class="social-link">
                         <img src="/assets/img/icons/max.svg" alt=""/>
                     </a>
                 </div>
