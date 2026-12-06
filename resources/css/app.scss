@@ -1,9 +1,16 @@
 @forward "partials/normalize";
 @forward "partials/reset";
 
+$color-black: #34312F;
+$color-accent-orange: #F07816;
+$color-accent-green: #9BB44B;
+
+
 body {
   font-family: "Inter", sans-serif;
-  color: #34312F;
+  color: $color-black;
+  background-color: #FBFBFB;
+  min-width: 390px;
 }
 
 body.ohidden {
@@ -20,3 +27,344 @@ body.ohidden {
   padding-right: 20px;
 }
 
+.top-header-inner {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  height: 30px;
+}
+
+.top-header {
+  background-color: #ffffff;
+}
+
+.top-header-menu ul {
+  display: flex;
+  column-gap: 30px;
+
+  > li > a {
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 100%;
+    text-decoration: none;
+    color: $color-black;
+  }
+}
+
+.top-header-info {
+  display: flex;
+  column-gap: 22px;
+  align-items: center;
+}
+
+.header-socials {
+  display: flex;
+  column-gap: 8px;
+}
+
+.header-social {
+  background-color: $color-accent-orange;
+  display: inline-flex;
+  align-content: center;
+  justify-content: center;
+  height: 16px;
+  width: 16px;
+  border-radius: 50%;
+
+  transition: background-color 0.2s;
+
+  &:hover {
+    background-color: $color-accent-green;
+  }
+
+  > img {
+    width: 9px;
+  }
+}
+
+.header-phone {
+  font-weight: 600;
+  color: $color-black;
+  text-decoration: none;
+  font-size: 14px;
+  display: flex;
+  column-gap: 12px;
+  padding: 4px 6px;
+}
+
+.header-phone__icon {
+  width: 16px;
+  height: 16px;
+  background-color: $color-accent-green;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.header-logo {
+  margin-right: 20px;
+
+  img {
+    height: 50px;
+  }
+}
+
+.main-header-inner {
+  display: flex;
+  padding-top: 7px;
+  padding-bottom: 7px;
+}
+
+.header-catalog-button {
+  margin-right: 20px;
+}
+
+.header-search {
+  flex: 1;
+  display: flex;
+  border: 1.5px solid #24222066;
+  border-radius: 90px;
+
+  > input[type=text] {
+    flex: 1;
+    background-color: transparent;
+    padding-left: 16px;
+    padding-right: 16px;
+    border: none;
+    border-radius: 90px 0 0 90px;
+    outline: none;
+
+    &::placeholder {
+      color: rgba(#34312F, .2);
+    }
+  }
+
+  > button {
+    color: $color-accent-green;
+    background-color: transparent;
+    border: none;
+    padding-right: 16px;
+    padding-left: 16px;
+    cursor: pointer;
+    transition: .2s color;
+
+    svg {
+      transform: translateY(1px);
+    }
+
+    &:hover {
+      color: $color-accent-orange;
+    }
+  }
+}
+
+.header-links {
+  display: flex;
+  align-items: center;
+  column-gap: 14px;
+  margin-right: 40px;
+  margin-left: 40px;
+}
+
+.header-link {
+  height: 34px;
+  width: 34px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid #A7A7A6;
+  border-radius: 50%;
+  color: $color-accent-green;
+  transition: {
+    property: border-color, color, background-color;
+    duration: 0.2s;
+  };
+
+  &:hover, &:active {
+    background-color: $color-accent-green;
+    border-color: $color-accent-green;
+    color: #ffffff;
+  }
+}
+
+.header-burger {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 34px;
+  height: 34px;
+  background-color: transparent;
+  border: none;
+  padding: 0;
+  cursor: pointer;
+  align-self: center;
+
+  span {
+    display: block;
+    height: 2px;
+    width: 26px;
+    border-radius: 2px;
+    background-color: $color-accent-green;
+    position: relative;
+    transition: .2s background-color;
+
+    &:before, &:after {
+      content: "";
+      height: 2px;
+      width: 26px;
+      display: block;
+      position: absolute;
+      background-color: $color-accent-green;
+      border-radius: 2px;
+      transform-origin: 0 50%;
+      transition: {
+        property: width, transform;
+        duration: .2s;
+      };
+    }
+
+    &:before {
+      top: -7px
+    }
+
+    &:after {
+      bottom: -7px
+    }
+  }
+
+  &.active span {
+    background-color: transparent;
+
+    &:before {
+      transform: rotate(45deg) translate(4px, -4px);
+      width: 22px;
+    }
+
+    &:after {
+      transform: rotate(-45deg) translate(3px, 5px);
+      width: 22px;
+    }
+  }
+}
+
+.header-catalog-button {
+  background-color: $color-accent-orange;
+  color: #ffffff;
+  border: 0;
+  border-radius: 4px;
+  width: 160px;
+  font-weight: 500;
+  font-size: 16px;
+  line-height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  column-gap: 14px;
+  cursor: pointer;
+  transition: .2s background-color;
+
+  &:hover {
+    background-color: $color-accent-green;
+  }
+
+  span {
+    display: block;
+    height: 2px;
+    width: 26px;
+    border-radius: 2px;
+    background-color: #ffffff;
+    position: relative;
+    transition: .2s background-color;
+
+    &:before, &:after {
+      content: "";
+      height: 2px;
+      width: 26px;
+      display: block;
+      position: absolute;
+      background-color: #ffffff;
+      border-radius: 2px;
+      transform-origin: 0 50%;
+      transition: {
+        property: width, transform;
+        duration: .2s;
+      };
+    }
+
+    &:before {
+      top: -7px
+    }
+
+    &:after {
+      bottom: -7px
+    }
+  }
+
+  &.active span {
+    background-color: transparent;
+
+    &:before {
+      transform: rotate(45deg) translate(4px, -4px);
+      width: 22px;
+    }
+
+    &:after {
+      transform: rotate(-45deg) translate(3px, 5px);
+      width: 22px;
+    }
+  }
+}
+
+.main-header__phone {
+  display: none;
+}
+
+@media (max-width: 1000px) {
+  .top-header {
+    display: none;
+  }
+  .main-header-inner {
+    flex-wrap: wrap;
+  }
+  .header-search {
+    width: 100%;
+    flex: auto;
+    order: 10;
+    height: 44px;
+    margin-top: 14px;
+  }
+  .header-links {
+    margin-left: auto;
+  }
+  .main-header__phone {
+    display: block;
+    align-self: center;
+    margin-right: 10px;
+  }
+}
+
+@media (max-width: 830px) {
+  .header-links {
+    display: none;
+  }
+  .main-header__phone {
+    margin-left: auto;
+  }
+}
+
+@media (max-width: 674px) {
+  .header-catalog-button {
+    display: none;
+  }
+}
+
+@media (max-width: 560px) {
+  .header-logo {
+    align-self: center;
+
+    img {
+      height: 24px;
+    }
+  }
+}
