@@ -798,7 +798,7 @@ body.ohidden {
     repeat: no-repeat;
     image: url("/assets/img/pages/welcome/banner-catalog.jpg");
     size: cover;
-    position: right 0 top -30px;
+    position: right 0 center;
     color: #e3e0cf;
   };
 
@@ -880,6 +880,9 @@ body.ohidden {
   }
   .banner-comfort__title {
     font-size: 30px;
+  }
+  .banner-catalog {
+    background-position: right 0 top -30px;
   }
   .banner-catalog__title {
     font-size: 22px;
