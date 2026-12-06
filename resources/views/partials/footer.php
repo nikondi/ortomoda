@@ -109,3 +109,23 @@
         </div>
     </div>
 </footer>
+
+<nav class="mobile-menu">
+    <ul>
+        <li>
+            <a href="#"><img src="/assets/img/icons/menu-home.svg" alt=""><span>Главная</span></a>
+        </li>
+        <li>
+            <a href="#"><img src="/assets/img/icons/menu-catalog.svg" alt=""><span>Каталог</span></a>
+        </li>
+        <li>
+            <a href="#"><img src="/assets/img/icons/menu-fav.svg" alt=""><span>Избранное</span></a>
+        </li>
+        <li>
+            <a href="#"><img src="/assets/img/icons/menu-cart.svg" alt=""><span>Корзина</span></a>
+        </li>
+        <li>
+            <a href="#"><img src="/assets/img/icons/menu-profile.svg" alt=""><span>Профиль</span></a>
+        </li>
+    </ul>
+</nav>
