@@ -91,3 +91,25 @@ $categories = [
         </div>
     </div>
 </section>
+
+<?php
+$cats = [
+    ['link' => '#', 'image' => '/assets/img/pages/welcome/cat-1.jpg', 'title' => 'ортопедическая обувь'],
+    ['link' => '#', 'image' => '/assets/img/pages/welcome/cat-2.jpg', 'title' => 'адаптивная одежда '],
+    ['link' => '#', 'image' => '/assets/img/pages/welcome/cat-3.jpg', 'title' => 'Ортопедические стельки'],
+    ['link' => '#', 'image' => '/assets/img/pages/welcome/cat-4.jpg', 'title' => 'Технические&nbsp;средства реабилитации'],
+]
+?>
+<section class="welcome-catalog">
+    <div class="container">
+        <div class="section-title">Каталог</div>
+        <div class="welcome-catalog-grid">
+            <?php foreach ($cats as $i => $cat): ?>
+                <a href="<?= $cat['link'] ?>" class="welcome-catalog-item"
+                   style="background-image: url('<?= $cat['image'] ?>');">
+                    <div class="welcome-catalog-item__title"><?= $cat['title'] ?></div>
+                </a>
+            <?php endforeach; ?>
+        </div>
+    </div>
+</section>

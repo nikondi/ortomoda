@@ -1074,6 +1074,56 @@ body.ohidden {
   }
 }
 
+.welcome-catalog {
+  margin-bottom: 80px;
+}
+
+.welcome-catalog-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+
+.welcome-catalog-item {
+  height: 350px;
+  background-position: left bottom;
+  background-size: cover;
+  border-radius: 16px;
+  display: flex;
+  align-items: flex-end;
+  padding-left: 30px;
+  padding-bottom: 40px;
+  text-decoration: none;
+
+  &__title {
+    color: #ffffff;
+    font-weight: 500;
+    font-size: 28px;
+    line-height: 100%;
+    text-transform: uppercase;
+    max-width: 280px;
+  }
+}
+
+@media (max-width: 950px) {
+  .welcome-catalog-item {
+    height: 188px;
+    padding-left: 16px;
+    padding-bottom: 16px;
+
+
+    &__title {
+      font-size: 20px;
+    }
+  }
+}
+
+@media (max-width: 575px) {
+  .welcome-catalog-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
 /* /WELCOME */
 
 

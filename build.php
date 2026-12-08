@@ -35,6 +35,9 @@ $to_clean = [
     DIST_PATH . '/hot',
     BASE_PATH . '/.vite',
 ];
+if (isset($my_args['demo']))
+    $to_clean[] = DEMO_PATH;
+
 foreach ($to_clean as $file) {
     if (file_exists($file)) {
         console_print("Delete $file");
