@@ -15,3 +15,8 @@ function view(string $view, array $data = []): void
     extract($data);
     include VIEW_PATH . $view;
 }
+
+function price_format($price): string
+{
+    return number_format($price, 0, '.', ' ');
+}
