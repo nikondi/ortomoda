@@ -447,12 +447,15 @@ body.ohidden {
   position: relative;
 }
 
+.footer-loyalty-section {
+  padding-top: 70px;
+  padding-bottom: 110px;
+}
+
 .footer-loyalty-inner {
   background-color: #F3F1EE;
   padding-top: 40px;
   padding-bottom: 40px;
-  margin-top: 70px;
-  margin-bottom: 110px;
 }
 
 .footer-loyalty__title {
@@ -515,10 +518,6 @@ body.ohidden {
   img {
     width: 315px;
   }
-}
-
-.page-footer {
-  margin-top: 90px;
 }
 
 .footer-inner {
@@ -675,9 +674,6 @@ body.ohidden {
 }
 
 @media (max-width: 767px) {
-  .page-footer {
-    margin-top: 0;
-  }
   .footer-menu {
     display: flex;
     flex-wrap: wrap;
@@ -1374,8 +1370,8 @@ body.ohidden {
 
 .welcome-advices-triggers {
   display: flex;
-  column-gap: 4px;
-  overflow: auto;
+  gap: 4px;
+  flex-wrap: wrap;
   width: 100%;
 }
 
@@ -1384,6 +1380,7 @@ body.ohidden {
   border-radius: 20px;
   border: 1px solid $color-black;
   background-color: transparent;
+  white-space: nowrap;
 
   font-weight: 500;
   font-size: 14px;
@@ -1424,5 +1421,36 @@ body.ohidden {
     &:hover {
       color: $color-accent-orange;
     }
+  }
+}
+
+.welcome-advices-section {
+  margin-bottom: 120px;
+}
+
+@media (max-width: 767px) {
+  .welcome-advices {
+    margin-right: -20px;
+    margin-left: -20px;
+    padding-right: 20px;
+    padding-left: 20px;
+
+    &:not(.swiper-initialized) {
+      .swiper-slide:not(:last-child) {
+        margin-right: 20px;
+      }
+    }
+  }
+  .welcome-advices-content {
+    width: 100%;
+    height: 360px;
+    padding: 20px;
+  }
+  .welcome-advices-wrapper {
+    padding: 15px;
+    height: 640px;
+  }
+  .welcome-advice-title {
+    font-size: 28px;
   }
 }

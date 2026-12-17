@@ -116,7 +116,7 @@ $cats = [
 
 <?php
 $advices = [
-    ['label' => 'Обувь', 'title' => 'Индивидуальное изготовление обуви', 'link' => '#', 'images' => ['/assets/img/pages/welcome/advice-background-1.jpg', '/assets/img/pages/welcome/advice-background-1.jpg']],
+    ['label' => 'Обувь', 'title' => 'Индивидуальное изготовление обуви', 'link' => '#', 'images' => ['/assets/img/pages/welcome/advice-background-1.jpg', '/assets/img/pages/welcome/advice-background-1-mobile.jpg']],
     ['label' => 'Одежда', 'title' => 'Индивидуальное изготовление одежды', 'link' => '#', 'images' => ['/assets/img/pages/welcome/advice-background-1.jpg', '/assets/img/pages/welcome/advice-background-1.jpg']],
     ['label' => 'Ортопедические стельки', 'title' => 'Индивидуальное изготовление ортопедических стелек', 'link' => '#', 'images' => ['/assets/img/pages/welcome/advice-background-3.jpg', '/assets/img/pages/welcome/advice-background-3.jpg']],
 ]
