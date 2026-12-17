@@ -200,3 +200,47 @@ $advices = [
         </div>
     </div>
 </section>
+
+
+<section class="welcome-orto-section">
+    <div class="container">
+        <div class="welcome-orto-top">
+            <div class="section-title">Орто-гид</div>
+            <a href="#">
+                Перейти в Орто-гид
+                <svg width="18" height="10">
+                    <use xlink:href="/assets/img/icons.svg#arrow-right"/>
+                </svg>
+            </a>
+        </div>
+        <div class="orto-wrapper">
+            <a href="#" class="orto-item">
+                <img src="/assets/img/icons/orto-guide.svg" alt=""/>
+                <div class="orto-item__text">
+                    <span>Как определить полноту стопы</span>
+                    <svg width="28" height="15">
+                        <use xlink:href="/assets/img/icons.svg#arrow-right-thin"/>
+                    </svg>
+                </div>
+            </a>
+            <a href="#" class="orto-item">
+                <img src="/assets/img/icons/orto-guide.svg" alt=""/>
+                <div class="orto-item__text">
+                    <span>Как работает электронный сертификат</span>
+                    <svg width="28" height="15">
+                        <use xlink:href="/assets/img/icons.svg#arrow-right-thin"/>
+                    </svg>
+                </div>
+            </a>
+            <a href="#" class="orto-item">
+                <img src="/assets/img/icons/orto-guide.svg" alt=""/>
+                <div class="orto-item__text">
+                    <span>Как выбрать обувь при отеках</span>
+                    <svg width="28" height="15">
+                        <use xlink:href="/assets/img/icons.svg#arrow-right-thin"/>
+                    </svg>
+                </div>
+            </a>
+        </div>
+    </div>
+</section>

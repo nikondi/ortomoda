@@ -8,10 +8,7 @@
                     Регистрация
                 </a>
 
-                <picture class="footer-loyalty__picture">
-                    <source media="(min-width: 1001px)" srcset="/assets/img/loyalty-desktop.png">
-                    <img src="/assets/img/loyalty-mobile.png" alt="">
-                </picture>
+                <img src="/assets/img/loyalty.png" alt="" class="footer-loyalty__picture"/>
             </div>
         </div>
     </div>
