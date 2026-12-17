@@ -170,3 +170,33 @@ $advices = [
         </div>
     </div>
 </section>
+
+<section class="welcome-help-section">
+    <div class="container">
+        <div class="section-title">Нужна помощь с выбором?</div>
+        <div class="welcome-help-wrapper">
+            <div class="welcome-help" style="background-image: url('/assets/img/pages/welcome/help-1.jpg');">
+                <div class="welcome-help-inner">
+                    <div class="welcome-help__icon">
+                        <img src="/assets/img/icons/laptop.svg" alt="">
+                    </div>
+                    <div class="welcome-help__label">он-лайн подбор</div>
+                    <div class="welcome-help__title">Рассказать о&nbsp;ситуации</div>
+                    <div class="welcome-help__text">Ассистент подберет товар, услугу или консультацию</div>
+                    <a href="#" class="btn">Написать</a>
+                </div>
+            </div>
+            <div class="welcome-help" style="background-image: url('/assets/img/pages/welcome/help-2.jpg');">
+                <div class="welcome-help-inner">
+                    <div class="welcome-help__icon welcome-help__icon--green">
+                        <img src="/assets/img/icons/person.svg" alt="">
+                    </div>
+                    <div class="welcome-help__label">индивидуальная консультация</div>
+                    <div class="welcome-help__title">Обратиться к&nbsp;ортопеду</div>
+                    <div class="welcome-help__text">Для индивидуального изготовления или снятия мерок</div>
+                    <a href="#" class="btn">Записаться</a>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
