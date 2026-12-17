@@ -244,3 +244,18 @@ $advices = [
         </div>
     </div>
 </section>
+
+<section class="welcome-about-section">
+    <div class="container">
+        <div class="welcome-about">
+            <div class="welcome-about__text">
+                <div class="section-title">25 лет создаем комфорт</div>
+                <div class="welcome-about__description">3-D сканирование, цифровое моделирование, автоматизированное и
+                    ручное производство
+                </div>
+                <a href="#" class="btn">Больше о компании</a>
+            </div>
+            <img src="/assets/img/pages/welcome/about.jpg" alt="" class="welcome-about__image"/>
+        </div>
+    </div>
+</section>
