@@ -1,8 +1,9 @@
 import Swiper from "swiper";
-import {FreeMode, Mousewheel, Scrollbar} from "swiper/modules";
+import {EffectFade, FreeMode, Mousewheel, Navigation, Pagination, Scrollbar, Thumbs} from "swiper/modules";
 
 export default function initWelcome() {
   initCatSlider();
+  initAdviceSlider();
 }
 
 function initCatSlider() {
@@ -56,5 +57,44 @@ function initCatSlider() {
         }
       });
     });
+  });
+}
+
+function initAdviceSlider() {
+  const wrapper = document.querySelector<HTMLDivElement>(".welcome-advices-wrapper");
+  if (!wrapper)
+    return;
+
+  const background = wrapper.querySelector<HTMLDivElement>(".welcome-advices-background");
+  const content = wrapper.querySelector<HTMLDivElement>(".welcome-advices-content");
+  const main = wrapper.querySelector<HTMLDivElement>(".welcome-advices");
+  const triggers = wrapper.querySelector<HTMLDivElement>(".welcome-advices-triggers");
+
+  const labels: string[] = JSON.parse(triggers.dataset.labels);
+
+  const backgroundSlider = new Swiper(background, {
+    modules: [EffectFade],
+    effect: "fade"
+  });
+
+  new Swiper(main, {
+    modules: [Navigation, Thumbs, Pagination],
+    loop: true,
+    spaceBetween: 30,
+    pagination: {
+      el: triggers,
+      clickable: true,
+      bulletClass: "welcome-advices-trigger",
+      bulletActiveClass: "active",
+      renderBullet: (i, className) =>
+        `<button type="button" class="${className}">${labels[i]}</button>`,
+    },
+    navigation: {
+      nextEl: content.querySelector<HTMLButtonElement>('.swiper-button-next'),
+      prevEl: content.querySelector<HTMLButtonElement>('.swiper-button-prev'),
+    },
+    thumbs: {
+      swiper: backgroundSlider
+    }
   });
 }
