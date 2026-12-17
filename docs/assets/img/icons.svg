@@ -28,4 +28,14 @@
               stroke-linejoin="round" stroke="currentColor"/>
     </symbol>
 
+    <symbol viewBox="0 0 30 17" fill="none" id="arrow-left-thin">
+        <path d="M29 8.5H0.999998M8.53846 16L0.999998 8.5L8.53846 1" stroke-width="2" stroke-linecap="round"
+              stroke-linejoin="round" stroke="currentColor"/>
+    </symbol>
+
+    <svg viewBox="0 0 30 17" fill="none" id="arrow-right-thin">
+        <path d="M1 8.5H29M21.4615 16L29 8.5L21.4615 1" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+              stroke="currentColor"/>
+    </svg>
+
 </svg>
