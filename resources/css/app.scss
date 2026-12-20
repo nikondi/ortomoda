@@ -473,7 +473,7 @@ body.ohidden {
   width: 100%;
   z-index: 1100;
   min-width: 340px;
-  
+
   transition: {
     duration: .1s, .2s;
     property: background-color, box-shadow;
@@ -491,6 +491,7 @@ body.ohidden {
 
 .catalog-burger {
   position: absolute;
+  min-width: 340px;
   top: calc(100% + 15px);
   left: 0;
   width: 100%;
