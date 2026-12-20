@@ -110,19 +110,44 @@
 <nav class="mobile-menu">
     <ul>
         <li>
-            <a href="#"><img src="/assets/img/icons/menu-home.svg" alt=""><span>Главная</span></a>
+            <a href="#">
+                <svg width="22" height="22">
+                    <use xlink:href="/assets/img/icons/menu.svg#home"/>
+                </svg>
+                <span>Главная</span>
+            </a>
         </li>
         <li>
-            <a href="#"><img src="/assets/img/icons/menu-catalog.svg" alt=""><span>Каталог</span></a>
+            <button class="mobile-catalog-trigger catalog-trigger">
+                <svg width="22" height="22">
+                    <use xlink:href="/assets/img/icons/menu.svg#catalog"/>
+                </svg>
+                <span>Каталог</span>
+            </button>
         </li>
         <li>
-            <a href="#"><img src="/assets/img/icons/menu-fav.svg" alt=""><span>Избранное</span></a>
+            <a href="#">
+                <svg width="22" height="22">
+                    <use xlink:href="/assets/img/icons/menu.svg#fav"/>
+                </svg>
+                <span>Избранное</span>
+            </a>
         </li>
         <li>
-            <a href="#"><img src="/assets/img/icons/menu-cart.svg" alt=""><span>Корзина</span></a>
+            <a href="#">
+                <svg width="22" height="22">
+                    <use xlink:href="/assets/img/icons/menu.svg#cart"/>
+                </svg>
+                <span>Корзина</span>
+            </a>
         </li>
         <li>
-            <a href="#"><img src="/assets/img/icons/menu-profile.svg" alt=""><span>Профиль</span></a>
+            <a href="#">
+                <svg width="22" height="22">
+                    <use xlink:href="/assets/img/icons/menu.svg#profile"/>
+                </svg>
+                <span>Профиль</span>
+            </a>
         </li>
     </ul>
 </nav>

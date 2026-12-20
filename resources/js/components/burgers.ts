@@ -1,34 +1,10 @@
+import {lockBody, unlockBody} from "@/helpers/popups";
+
 export default function initBurgers() {
-  const burger = document.querySelector<HTMLButtonElement>(".header-burger");
+  const burger = document.querySelector<HTMLButtonElement>(".header-burger-trigger");
   burger.addEventListener("click", function () {
     burger.classList.toggle("active");
   })
-
-  const catalog = document.querySelector<HTMLButtonElement>(".header-catalog-button");
-  catalog.addEventListener("click", function () {
-    catalog.classList.toggle("active");
-  })
-  /*  document.querySelector('.burger-close').addEventListener('click', () => {
-      const menu = document.querySelector<HTMLElement>('.header-menu');
-      menu.classList.remove('active');
-      unlockBody();
-    });
-    const burger = document.querySelector<HTMLElement>(".header-burger");
-    burger.addEventListener('click', () => {
-      const menu = document.querySelector<HTMLElement>('.header-menu');
-
-      if (menu.classList.contains('active')) {
-        document.querySelector('.burger-close').classList.remove('active');
-        menu.classList.remove('active');
-        burger.classList.remove('active');
-        unlockBody();
-      } else {
-        document.querySelector('.burger-close').classList.add('active');
-        menu.classList.add('active');
-        burger.classList.add('active');
-        lockBody();
-      }
-    });*/
 
   const media = window.matchMedia('(max-width: 767px)');
   const openSubmenu = (submenu: HTMLElement) => {
@@ -88,4 +64,104 @@ export default function initBurgers() {
       }
     });
   });
+
+  initCatalogBurger();
+}
+
+
+function initCatalogBurger() {
+  const wrapper = document.querySelector<HTMLDivElement>('.catalog-burger');
+
+  const triggers = wrapper.querySelectorAll<HTMLAnchorElement>('.has-sub');
+  const subs = wrapper.querySelector<HTMLDivElement>('.catalog-burger-subs');
+  const def = wrapper.querySelector<HTMLDivElement>('.catalog-burger-default');
+  const contents = subs.querySelectorAll<HTMLDivElement>('.catalog-burger-sub');
+  const inner = wrapper.querySelector<HTMLDivElement>('.catalog-burger-inner');
+
+  const heading_sub = wrapper.querySelector<HTMLSpanElement>('.cb-heading-sub span');
+
+  const close_trigger = wrapper.querySelector<HTMLButtonElement>('.cb-close');
+  const openTriggers = document.querySelectorAll<HTMLButtonElement>(".catalog-trigger");
+
+  const open = () => {
+    openTriggers.forEach(function (trigger) {
+      trigger.classList.add("active");
+    });
+    wrapper.classList.add("active");
+    window.addEventListener('keyup', closeOnEscape);
+    lockBody();
+  }
+  const close = () => {
+    openTriggers.forEach(function (trigger) {
+      trigger.classList.remove("active");
+    });
+    wrapper.classList.remove('active');
+    window.removeEventListener('keyup', closeOnEscape);
+    unlockBody();
+  }
+  const closeOnEscape = (e: KeyboardEvent) => {
+    if (e.key == 'Escape')
+      close();
+  }
+  const toggle = (e: PointerEvent) => {
+    if ((e.target as HTMLElement).closest('.catalog-trigger').classList.contains('active'))
+      close();
+    else
+      open();
+  }
+
+  openTriggers.forEach(function (trigger) {
+    trigger.addEventListener("click", toggle);
+  });
+  close_trigger.addEventListener("click", close);
+  document.addEventListener('click', event => {
+    if (!inner.contains(event.target as HTMLElement) && !(event.target as HTMLElement).closest('.catalog-trigger'))
+      close();
+  })
+
+
+  const setCurrentMenu = (name: string | null) => {
+    let changed = false;
+    let title = '';
+    contents.forEach((c) => {
+      if (c.dataset.name === name) {
+        c.classList.add('active');
+        changed = true;
+      } else
+        c.classList.remove('active');
+    });
+
+    triggers.forEach((t) => {
+      if (t.dataset.sub == name) {
+        t.classList.add('active');
+        title = t.dataset.title;
+      } else
+        t.classList.remove('active');
+    })
+
+    heading_sub.innerText = title;
+    inner.scrollTo({top: 0, behavior: 'smooth'});
+
+
+    if (changed) {
+      def.classList.remove('active');
+      subs.classList.add('active');
+      wrapper.classList.add('subs-opened');
+    } else {
+      def.classList.add('active');
+      subs.classList.remove('active');
+      wrapper.classList.remove('subs-opened');
+    }
+  }
+
+  triggers.forEach((t) => {
+    t.addEventListener('click', (e) => {
+      e.preventDefault();
+      setCurrentMenu(t.classList.contains('active') ? null : t.dataset.sub);
+    });
+  });
+
+  document.querySelectorAll<HTMLButtonElement>('.cb-back').forEach((b) => {
+    b.addEventListener('click', () => setCurrentMenu(null))
+  })
 }

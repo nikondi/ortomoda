@@ -16,5 +16,16 @@ document.addEventListener('DOMContentLoaded', function () {
 
   // pages
   initWelcome();
-});
 
+  const header = document.querySelector<HTMLElement>(".page-header");
+
+  function checkScroll() {
+    if (window.scrollY >= 10)
+      header.classList.add("scrolled");
+    else
+      header.classList.remove("scrolled");
+  }
+
+  window.addEventListener("scroll", checkScroll);
+  checkScroll();
+});
