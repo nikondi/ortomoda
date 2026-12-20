@@ -16,7 +16,11 @@ body {
 body.ohidden {
   height: 100vh;
   overflow-y: hidden;
-  width: 100%;
+  margin-right: var(--scrollbar-width, 0px);
+
+  .page-header {
+    padding-right: var(--scrollbar-width, 0px);
+  }
 }
 
 .container {
@@ -995,6 +999,7 @@ body.ohidden {
 .footer-loyalty-section {
   padding-top: 70px;
   padding-bottom: 110px;
+  overflow: hidden;
 }
 
 .footer-loyalty-inner {
