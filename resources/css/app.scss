@@ -485,11 +485,11 @@ body.ohidden {
   }
 }
 
-.no-js .catalog-burger {
+.no-js .header-burger {
   display: none;
 }
 
-.catalog-burger {
+.header-burger {
   position: absolute;
   min-width: 340px;
   top: calc(100% + 15px);
@@ -504,14 +504,14 @@ body.ohidden {
   };
 }
 
-.catalog-burger.active {
+.header-burger.active {
   visibility: visible;
   opacity: 1;
   transform: translateY(0);
 }
 
 
-.catalog-burger-inner {
+.header-burger-inner {
   box-shadow: 0 8px 22px 0 #00000012;
   background-color: #ffffff;
   border-radius: 16px;
@@ -520,7 +520,7 @@ body.ohidden {
   max-height: calc(100dvh - 130px);
 }
 
-.catalog-burger-list {
+.header-burger-list {
   background-color: #F3F1EE;
   width: 100%;
   max-width: 335px;
@@ -528,20 +528,20 @@ body.ohidden {
   overflow: auto;
 }
 
-.catalog-burger-ai {
+.header-burger-ai {
   display: flex;
   width: 100%;
   justify-content: space-between;
   padding-right: 16px;
   padding-left: 18px;
   border-radius: 9px;
+  margin-bottom: 14px;
 }
 
-.catalog-burger-menu {
+.header-burger-menu {
   display: flex;
   flex-direction: column;
   row-gap: 8px;
-  margin-top: 14px;
 
   > li > a {
     display: flex;
@@ -576,8 +576,8 @@ body.ohidden {
 }
 
 
-.catalog-burger-subs,
-.catalog-burger-default {
+.header-burger-subs,
+.header-burger-default {
   flex: 1;
   padding: 20px;
   border: 1px solid #D9DED8;
@@ -589,13 +589,13 @@ body.ohidden {
   }
 }
 
-.catalog-burger-sub {
+.header-burger-sub {
   &:not(.active) {
     display: none;
   }
 }
 
-.catalog-burger-advice {
+.header-burger-advice {
   background-color: #F3F1EE;
   border-radius: 16px;
   padding: 40px;
@@ -628,7 +628,7 @@ body.ohidden {
   }
 }
 
-.cb-menus {
+.hb-menus {
   display: grid;
   grid-template-columns: repeat(2, 1fr);
   gap: 16px;
@@ -638,7 +638,7 @@ body.ohidden {
   }
 }
 
-.cb-menu {
+.hb-menu {
   background-color: #F9F9F9;
   border: 1px solid #D9DED8;
   border-radius: 12px;
@@ -670,7 +670,7 @@ body.ohidden {
         color: $color-accent-orange;
       }
 
-      &.cb-showall {
+      &.hb-showall {
         font-family: 'Manrope', "Inter", sans-serif;
         font-weight: 600;
         font-size: 14px;
@@ -699,7 +699,7 @@ body.ohidden {
   }
 }
 
-.cb-assist {
+.hb-assist {
   background-color: #F3F1EE;
   border-radius: 12px;
   padding: 22px;
@@ -744,7 +744,7 @@ body.ohidden {
   }
 }
 
-.cb-heading {
+.hb-heading {
   height: 52px;
   justify-content: space-between;
   align-items: center;
@@ -755,13 +755,13 @@ body.ohidden {
   background-color: #FBFBFB;
 }
 
-.cb-heading-default {
+.hb-heading-default {
   padding-left: 20px;
   font-weight: 500;
   font-size: 26px;
 }
 
-.cb-close {
+.hb-close {
   width: 52px;
   height: 52px;
   border: none;
@@ -774,7 +774,7 @@ body.ohidden {
   }
 }
 
-.cb-back {
+.hb-back {
   width: 52px;
   height: 52px;
   border: none;
@@ -783,7 +783,7 @@ body.ohidden {
   padding-left: 20px;
 }
 
-.cb-heading-sub {
+.hb-heading-sub {
   align-items: center;
   font-weight: 500;
   font-size: 18px;
@@ -791,16 +791,16 @@ body.ohidden {
 
 
 @media (max-width: 1200px) {
-  .cb-menus {
+  .hb-menus {
     display: flex;
 
-    .cb-menu {
+    .hb-menu {
       flex: 1 1 auto; /* база = ширина контента, остаток делится поровну */
       max-width: 50%; /* если колонок мало, одна не растянется на всё */
       min-width: min-content; /* не сжимается уже самого длинного слова */
 
       &:first-child:nth-last-child(2),
-      &:first-child:nth-last-child(2) ~ .cb-menu {
+      &:first-child:nth-last-child(2) ~ .hb-menu {
         flex: 1 1 0; /* ровно две колонки — делим поровну */
       }
     }
@@ -808,43 +808,43 @@ body.ohidden {
 }
 
 @media (max-width: 1000px) {
-  .cb-menus {
+  .hb-menus {
     flex-direction: column;
 
-    .cb-menu {
+    .hb-menu {
       width: 100%;
       max-width: unset;
     }
   }
-  .catalog-burger-advice {
+  .header-burger-advice {
     flex-direction: column;
   }
 }
 
 @media (max-width: 767px) {
-  .cb-heading {
+  .hb-heading {
     display: flex;
   }
 
-  .cb-heading-sub {
+  .hb-heading-sub {
     display: none;
   }
 
-  .cb-heading-default {
+  .hb-heading-default {
     display: flex;
   }
 
 
-  .catalog-burger.subs-opened {
-    .cb-heading-default {
+  .header-burger.subs-opened {
+    .hb-heading-default {
       display: none;
     }
 
-    .cb-heading-sub {
+    .hb-heading-sub {
       display: flex;
     }
   }
-  .catalog-burger {
+  .header-burger {
     position: fixed;
     top: 0;
     left: 0;
@@ -856,7 +856,7 @@ body.ohidden {
       height: 100%;
     }
   }
-  .catalog-burger-inner {
+  .header-burger-inner {
     flex-direction: column;
     width: 100%;
     overflow: auto;
@@ -868,7 +868,7 @@ body.ohidden {
     max-height: unset;
   }
 
-  .catalog-burger-default {
+  .header-burger-default {
     border: 0;
     border-radius: unset;
     order: 10;
@@ -882,11 +882,11 @@ body.ohidden {
       display: block;
     }
   }
-  .cb-default-heading {
+  .hb-default-heading {
     display: flex;
   }
 
-  .catalog-burger-advice {
+  .header-burger-advice {
     padding: 15px;
     gap: 0;
 
@@ -905,18 +905,18 @@ body.ohidden {
     }
   }
 
-  .catalog-burger-list {
+  .header-burger-list {
     max-width: unset;
     padding: 0 16px;
     border-radius: 12px;
     order: 20;
     overflow: visible;
 
-    .catalog-burger-ai {
+    .header-burger-ai {
       display: none;
     }
   }
-  .catalog-burger-menu {
+  .header-burger-menu {
     margin-top: 0;
     row-gap: 0;
 
@@ -937,23 +937,23 @@ body.ohidden {
       }
     }
   }
-  .catalog-burger-inner {
+  .header-burger-inner {
     padding-left: 0;
     padding-right: 0;
     height: 100%;
   }
-  .catalog-burger-subs,
-  .catalog-burger-default {
+  .header-burger-subs,
+  .header-burger-default {
     padding-right: 20px;
     padding-left: 20px;
     overflow: visible;
   }
-  .catalog-burger-list {
+  .header-burger-list {
     margin-left: 20px;
     margin-right: 20px;
     width: auto;
   }
-  .catalog-burger-subs {
+  .header-burger-subs {
     background-color: transparent;
     height: auto;
     overflow: visible;
@@ -963,25 +963,25 @@ body.ohidden {
     padding-top: 0;
     padding-bottom: 0;
   }
-  .cb-menu {
+  .hb-menu {
     background-color: #fff;
     padding: 16px;
 
     &__list {
       gap: 0;
 
-      li a.cb-showall {
+      li a.hb-showall {
         background-color: #FBFBFB;
         margin-top: 14px;
       }
     }
   }
-  .catalog-burger-sub {
+  .header-burger-sub {
     position: relative;
   }
-  .catalog-burger.subs-opened {
-    .catalog-burger-default,
-    .catalog-burger-list {
+  .header-burger.subs-opened {
+    .header-burger-default,
+    .header-burger-list {
       display: none;
     }
   }

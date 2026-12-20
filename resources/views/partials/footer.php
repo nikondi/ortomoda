@@ -118,7 +118,7 @@
             </a>
         </li>
         <li>
-            <button class="mobile-catalog-trigger catalog-trigger">
+            <button class="mobile-catalog-trigger catalog-trigger-catalog">
                 <svg width="22" height="22">
                     <use xlink:href="/assets/img/icons/menu.svg#catalog"/>
                 </svg>
