@@ -152,11 +152,11 @@
                     </ul>
                 </div>
                 <div class="header-burger-default active">
-                    <div class="header-burger-advice">
-                        <div class="header-burger-advice__title">
+                    <div class="ai-advice">
+                        <div class="ai-advice__title">
                             Найдём подходящий вариант
                         </div>
-                        <div class="header-burger-advice__text">
+                        <div class="ai-advice__text">
                             <p>Ответьте на несколько вопросов — покажем товары по вашим задачам и особенностям.</p>
                             <a href="#" class="btn">
                                 <img src="/assets/img/icons/ai.svg" alt="" style="margin-right: 10px">
@@ -191,15 +191,15 @@
                             <div class="hb-menu">
                                 <div class="hb-menu__title">Линейка</div>
                                 <ul class="hb-menu__list">
-                                    <li><a href="#">Диабетическая стопа</a></li>
-                                    <li><a href="#">Обувь на протез или ортез</a></li>
-                                    <li><a href="#">Вальгусная или варусная деформация</a></li>
-                                    <li><a href="#">Лимфостаз</a></li>
-                                    <li><a href="#">Комфорт</a></li>
-                                    <li><a href="#">Реабилитационная обувь</a></li>
-                                    <li><a href="#">ДЦП</a></li>
-                                    <li><a href="#">Первые шаги</a></li>
-                                    <li><a href="#" class="hb-showall">Смотреть все</a></li>
+                                    <li><a href="/catalog/products">Диабетическая стопа</a></li>
+                                    <li><a href="/catalog/products">Обувь на протез или ортез</a></li>
+                                    <li><a href="/catalog/products">Вальгусная или варусная деформация</a></li>
+                                    <li><a href="/catalog/products">Лимфостаз</a></li>
+                                    <li><a href="/catalog/products">Комфорт</a></li>
+                                    <li><a href="/catalog/products">Реабилитационная обувь</a></li>
+                                    <li><a href="/catalog/products">ДЦП</a></li>
+                                    <li><a href="/catalog/products">Первые шаги</a></li>
+                                    <li><a href="/catalog/products" class="hb-showall">Смотреть все</a></li>
                                 </ul>
                             </div>
                         </div>
@@ -233,14 +233,14 @@
                             <div class="hb-menu">
                                 <div class="hb-menu__title">Линейка</div>
                                 <ul class="hb-menu__list">
-                                    <li><a href="#">При ДЦП и мышечном гипертонусе</a></li>
-                                    <li><a href="#">При РАС и гиперчуствительности</a></li>
-                                    <li><a href="#">Для пользователей колясок</a></li>
-                                    <li><a href="#">Паллиативный статус</a></li>
-                                    <li><a href="#">При артрите и после инсульта</a></li>
-                                    <li><a href="#">При диабете и наличии стом</a></li>
-                                    <li><a href="#">При наличии протеза, ортеза</a></li>
-                                    <li><a href="#" class="hb-showall">Смотреть все</a></li>
+                                    <li><a href="/catalog/products">При ДЦП и мышечном гипертонусе</a></li>
+                                    <li><a href="/catalog/products">При РАС и гиперчуствительности</a></li>
+                                    <li><a href="/catalog/products">Для пользователей колясок</a></li>
+                                    <li><a href="/catalog/products">Паллиативный статус</a></li>
+                                    <li><a href="/catalog/products">При артрите и после инсульта</a></li>
+                                    <li><a href="/catalog/products">При диабете и наличии стом</a></li>
+                                    <li><a href="/catalog/products">При наличии протеза, ортеза</a></li>
+                                    <li><a href="/catalog/products" class="hb-showall">Смотреть все</a></li>
                                 </ul>
                             </div>
                         </div>
@@ -424,11 +424,11 @@
                     </ul>
                 </div>
                 <div class="header-burger-default active">
-                    <div class="header-burger-advice">
-                        <div class="header-burger-advice__title">
+                    <div class="ai-advice">
+                        <div class="ai-advice__title">
                             Найдём подходящий вариант
                         </div>
-                        <div class="header-burger-advice__text">
+                        <div class="ai-advice__text">
                             <p>Ответьте на несколько вопросов — покажем товары по вашим задачам и особенностям.</p>
                             <a href="#" class="btn">
                                 <img src="/assets/img/icons/ai.svg" alt="" style="margin-right: 10px">

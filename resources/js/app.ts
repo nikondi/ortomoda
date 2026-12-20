@@ -5,7 +5,7 @@ import "swiper/css/effect-fade";
 import "swiper/css/free-mode";
 
 import {initBurgers} from "@/components";
-import {initWelcome} from "@/pages";
+import {initAbout, initWelcome} from "@/pages";
 
 
 document.addEventListener('DOMContentLoaded', function () {
@@ -16,7 +16,9 @@ document.addEventListener('DOMContentLoaded', function () {
 
   // pages
   initWelcome();
+  initAbout();
 
+  // HEADER
   const header = document.querySelector<HTMLElement>(".page-header");
 
   function checkScroll() {

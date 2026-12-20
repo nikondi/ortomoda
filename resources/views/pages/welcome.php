@@ -36,11 +36,11 @@
 <?php
 $sample_products = [
     ['id' => 1, 'link' => '#', 'image' => '/assets/img/products/1.jpg', 'label' => 'ХИТ', 'discount' => null, 'is_fav' => false, 'has_cert' => false, 'price' => 7812, 'old_price' => 10812, 'title' => 'Полуботинки женские 88039-СВ-Т-901'],
-    ['id' => 2, 'link' => '#', 'image' => '/assets/img/products/1.jpg', 'label' => null, 'discount' => '-20%', 'is_fav' => true, 'has_cert' => true, 'price' => 7812, 'old_price' => null, 'title' => 'Полуботинки женские 88039-СВ-Т-901'],
-    ['id' => 3, 'link' => '#', 'image' => '/assets/img/products/1.jpg', 'label' => 'ХИТ', 'discount' => null, 'is_fav' => false, 'has_cert' => true, 'price' => 7812, 'old_price' => null, 'title' => 'Полуботинки женские 88039-СВ-Т-901'],
-    ['id' => 4, 'link' => '#', 'image' => '/assets/img/products/1.jpg', 'label' => null, 'discount' => '-20%', 'is_fav' => false, 'has_cert' => true, 'price' => 7812, 'old_price' => null, 'title' => 'Полуботинки женские 88039-СВ-Т-901'],
+    ['id' => 2, 'link' => '#', 'image' => '/assets/img/products/2.jpg', 'label' => null, 'discount' => '-20%', 'is_fav' => true, 'has_cert' => true, 'price' => 7812, 'old_price' => null, 'title' => 'Полуботинки женские 88039-СВ-Т-901'],
+    ['id' => 3, 'link' => '#', 'image' => '/assets/img/products/3.png', 'label' => 'ХИТ', 'discount' => null, 'is_fav' => false, 'has_cert' => true, 'price' => 7812, 'old_price' => null, 'title' => 'Полуботинки женские 88039-СВ-Т-901'],
+    ['id' => 4, 'link' => '#', 'image' => '/assets/img/products/2.jpg', 'label' => null, 'discount' => '-20%', 'is_fav' => false, 'has_cert' => true, 'price' => 7812, 'old_price' => null, 'title' => 'Полуботинки женские 88039-СВ-Т-901'],
     ['id' => 5, 'link' => '#', 'image' => '/assets/img/products/1.jpg', 'label' => 'ХИТ', 'discount' => null, 'is_fav' => false, 'has_cert' => false, 'price' => 7812, 'old_price' => 10812, 'title' => 'Полуботинки женские 88039-СВ-Т-901'],
-    ['id' => 6, 'link' => '#', 'image' => '/assets/img/products/1.jpg', 'label' => null, 'discount' => '-20%', 'is_fav' => false, 'has_cert' => true, 'price' => 7812, 'old_price' => null, 'title' => 'Полуботинки женские 88039-СВ-Т-901'],
+    ['id' => 6, 'link' => '#', 'image' => '/assets/img/products/3.png', 'label' => null, 'discount' => '-20%', 'is_fav' => false, 'has_cert' => true, 'price' => 7812, 'old_price' => null, 'title' => 'Полуботинки женские 88039-СВ-Т-901'],
     ['id' => 7, 'link' => '#', 'image' => '/assets/img/products/1.jpg', 'label' => 'ХИТ', 'discount' => null, 'is_fav' => false, 'has_cert' => true, 'price' => 7812, 'old_price' => null, 'title' => 'Полуботинки женские 88039-СВ-Т-901'],
     ['id' => 8, 'link' => '#', 'image' => '/assets/img/products/1.jpg', 'label' => null, 'discount' => '-20%', 'is_fav' => false, 'has_cert' => true, 'price' => 7812, 'old_price' => null, 'title' => 'Полуботинки женские 88039-СВ-Т-901'],
 ];

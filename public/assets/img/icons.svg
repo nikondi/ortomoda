@@ -43,5 +43,8 @@
               stroke="currentColor"/>
     </symbol>
 
-
+    <symbol viewBox="0 0 8 8" fill="none" id="times">
+        <path d="M1 1.00505L6.65685 6.6619M6.65748 1L1.00063 6.65685" stroke-width="2" stroke-linecap="round"
+              stroke="#34312F"/>
+    </symbol>
 </svg>
