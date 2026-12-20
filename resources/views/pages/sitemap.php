@@ -30,6 +30,12 @@
 <body class="no-js">
 <ul>
     <li><a href="/">Главная</a></li>
+    <li>
+        <a>Каталог</a>
+        <ul>
+            <li><a href="/catalog/products.html">Товары</a></li>
+        </ul>
+    </li>
 </ul>
 
 <?php if (!defined('BUILD')): ?>
