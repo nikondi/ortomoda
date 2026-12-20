@@ -18,7 +18,8 @@ body.ohidden {
   overflow-y: hidden;
   margin-right: var(--scrollbar-width, 0px);
 
-  .page-header {
+  .page-header,
+  .header-burger {
     padding-right: var(--scrollbar-width, 0px);
   }
 }
