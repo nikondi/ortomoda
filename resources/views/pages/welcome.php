@@ -20,7 +20,7 @@
             </div>
             <div class="banner-catalog">
                 <div class="banner-catalog__title">Каталог</div>
-                <a href="#" class="banner-link">Смотреть все</a>
+                <a href="/catalog" class="banner-link">Смотреть все</a>
             </div>
             <div class="banner-gos">
                 <div class="banner-gos__title">Новый госконтракт</div>
@@ -46,11 +46,11 @@ $sample_products = [
 ];
 
 $categories = [
-    ['id' => 1, 'title' => 'Диабетическая стопа', 'description' => 'Профилактика мозолей благодаря бесшовной конструкции и правильное распределение нагрузки', 'link' => '#', 'items' => $sample_products,],
-    ['id' => 2, 'title' => 'Отеки и лимфостаз', 'description' => 'Профилактика мозолей благодаря бесшовной конструкции и правильное распределение нагрузки', 'link' => '#', 'items' => $sample_products,],
-    ['id' => 3, 'title' => 'Обувь на протез', 'description' => 'Профилактика мозолей благодаря бесшовной конструкции и правильное распределение нагрузки', 'link' => '#', 'items' => $sample_products,],
-    ['id' => 4, 'title' => 'Hallux Valgus (косточка)', 'description' => 'Профилактика мозолей благодаря бесшовной конструкции и правильное распределение нагрузки', 'link' => '#', 'items' => $sample_products,],
-    ['id' => 5, 'title' => 'Ограниченная мобильность', 'description' => 'Профилактика мозолей благодаря бесшовной конструкции и правильное распределение нагрузки', 'link' => '#', 'items' => $sample_products,],
+    ['id' => 1, 'link' => '/catalog/products', 'title' => 'Диабетическая стопа', 'description' => 'Профилактика мозолей благодаря бесшовной конструкции и правильное распределение нагрузки', 'items' => $sample_products,],
+    ['id' => 2, 'link' => '/catalog/products', 'title' => 'Отеки и лимфостаз', 'description' => 'Профилактика мозолей благодаря бесшовной конструкции и правильное распределение нагрузки', 'items' => $sample_products,],
+    ['id' => 3, 'link' => '/catalog/products', 'title' => 'Обувь на протез', 'description' => 'Профилактика мозолей благодаря бесшовной конструкции и правильное распределение нагрузки', 'items' => $sample_products,],
+    ['id' => 4, 'link' => '/catalog/products', 'title' => 'Hallux Valgus (косточка)', 'description' => 'Профилактика мозолей благодаря бесшовной конструкции и правильное распределение нагрузки', 'items' => $sample_products,],
+    ['id' => 5, 'link' => '/catalog/products', 'title' => 'Ограниченная мобильность', 'description' => 'Профилактика мозолей благодаря бесшовной конструкции и правильное распределение нагрузки', 'items' => $sample_products,],
 ]
 ?>
 <section class="slider-wrapper cat-sliders-section">
@@ -94,10 +94,10 @@ $categories = [
 
 <?php
 $cats = [
-    ['link' => '#', 'image' => '/assets/img/pages/welcome/cat-1.jpg', 'title' => 'ортопедическая обувь'],
-    ['link' => '#', 'image' => '/assets/img/pages/welcome/cat-2.jpg', 'title' => 'адаптивная одежда '],
-    ['link' => '#', 'image' => '/assets/img/pages/welcome/cat-3.jpg', 'title' => 'Ортопедические стельки'],
-    ['link' => '#', 'image' => '/assets/img/pages/welcome/cat-4.jpg', 'title' => 'Технические&nbsp;средства реабилитации'],
+    ['link' => '/catalog/products', 'image' => '/assets/img/pages/welcome/cat-1.jpg', 'title' => 'ортопедическая обувь'],
+    ['link' => '/catalog/products', 'image' => '/assets/img/pages/welcome/cat-2.jpg', 'title' => 'адаптивная одежда '],
+    ['link' => '/catalog/products', 'image' => '/assets/img/pages/welcome/cat-3.jpg', 'title' => 'Ортопедические стельки'],
+    ['link' => '/catalog/products', 'image' => '/assets/img/pages/welcome/cat-4.jpg', 'title' => 'Технические&nbsp;средства реабилитации'],
 ]
 ?>
 <section class="welcome-catalog">
@@ -114,60 +114,9 @@ $cats = [
     </div>
 </section>
 
-<?php
-$advices = [
-    ['label' => 'Обувь', 'title' => 'Индивидуальное изготовление обуви', 'link' => '#', 'images' => ['/assets/img/pages/welcome/advice-background-1.jpg', '/assets/img/pages/welcome/advice-background-1-mobile.jpg']],
-    ['label' => 'Одежда', 'title' => 'Индивидуальное изготовление одежды', 'link' => '#', 'images' => ['/assets/img/pages/welcome/advice-background-1.jpg', '/assets/img/pages/welcome/advice-background-1.jpg']],
-    ['label' => 'Ортопедические стельки', 'title' => 'Индивидуальное изготовление ортопедических стелек', 'link' => '#', 'images' => ['/assets/img/pages/welcome/advice-background-3.jpg', '/assets/img/pages/welcome/advice-background-3.jpg']],
-]
-?>
 <section class="welcome-advices-section">
     <div class="container">
-        <div class="welcome-advices-wrapper">
-            <div class="swiper welcome-advices-background">
-                <div class="swiper-wrapper">
-                    <?php foreach ($advices as $i => $advice): ?>
-                        <div class="swiper-slide">
-                            <picture>
-                                <source media="(min-width: 1001px)" srcset="<?= $advice['images'][0] ?>">
-                                <img src="<?= $advice['images'][1] ?>" alt="">
-                            </picture>
-                        </div>
-                    <?php endforeach; ?>
-                </div>
-            </div>
-            <div class="welcome-advices-content">
-                <div class="welcome-advices-triggers"
-                     data-labels="<?= htmlspecialchars(json_encode(array_column($advices, 'label'))) ?>">
-                    <?php foreach ($advices as $i => $advice): ?>
-                        <button type="button"
-                                class="welcome-advices-trigger<?= $i == 0 ? ' active' : '' ?>"><?= $advice['label'] ?></button>
-                    <?php endforeach; ?>
-                </div>
-                <div class="swiper welcome-advices">
-                    <div class="swiper-wrapper">
-                        <?php foreach ($advices as $advice): ?>
-                            <div class="swiper-slide">
-                                <div class="welcome-advice-title"><?= $advice['title'] ?></div>
-                                <a href="<?= $advice['link'] ?>" class="btn">Заказать</a>
-                            </div>
-                        <?php endforeach; ?>
-                    </div>
-                </div>
-                <div class="welcome-advices-buttons">
-                    <button type="button" class="swiper-button-prev">
-                        <svg width="28" height="15">
-                            <use xlink:href="/assets/img/icons.svg#arrow-left-thin"/>
-                        </svg>
-                    </button>
-                    <button type="button" class="swiper-button-next">
-                        <svg width="28" height="15">
-                            <use xlink:href="/assets/img/icons.svg#arrow-right-thin"/>
-                        </svg>
-                    </button>
-                </div>
-            </div>
-        </div>
+        <?php include VIEW_PATH . 'partials/welcome-advice.php'; ?>
     </div>
 </section>
 
