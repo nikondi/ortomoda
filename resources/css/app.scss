@@ -2398,7 +2398,7 @@ body.ohidden {
   display: flex;
   justify-content: space-between;
   align-items: flex-end;
-  gap: 20px;
+  gap: 24px 20px;
 
   &__title {
     font-weight: 300;
@@ -2414,6 +2414,22 @@ body.ohidden {
       font-weight: 400;
       font-size: 18px;
       line-height: 100%;
+    }
+  }
+}
+
+@media (max-width: 767px) {
+  .cat-ai-advice {
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 20px;
+
+    &__title {
+      font-size: 36px;
+    }
+
+    &__text p {
+      font-size: 16px;
     }
   }
 }
