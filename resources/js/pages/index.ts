@@ -1,2 +1,2 @@
 export {default as initWelcome} from "./welcome";
-export {default as initAbout} from "./about";
+export {default as initCatalog} from "./catalog";
