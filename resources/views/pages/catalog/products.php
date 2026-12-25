@@ -236,11 +236,11 @@ $sample_products = [
                         <div
                             class="cf-group<?= $filter['slide'] ? ' slide' : '' ?><?= $hasHidden ? ' has-hidden' : '' ?>">
                             <div
-                                class="cf-group__title<?= $filter['opened'] ? ' active' : '' ?>"><?= $filter['title'] ?></div>
-                            <div class="cf-group__content<?= $filter['opened'] ? ' active' : '' ?>">
+                                class="cf-group__title<?= ($filter['opened'] ?? false) ? ' active' : '' ?>"><?= $filter['title'] ?></div>
+                            <div class="cf-group__content<?= ($filter['opened'] ?? false) ? ' active' : '' ?>">
                                 <?php foreach ($filter['items'] as $item): ?>
                                     <?php if ($item['type'] == 'checkbox'): ?>
-                                        <label class="cf-checkbox<?= $item['hidden'] ? ' hidden' : '' ?>">
+                                        <label class="cf-checkbox<?= ($item['hidden'] ?? false) ? ' hidden' : '' ?>">
                                             <input type="checkbox" name="<?= $item['name']; ?>"/>
                                             <span></span>
                                             <span><?= $item['label'] ?></span>
